@@ -3,6 +3,8 @@ Reddit Clone - Next.js Project
 Project Overview:
 This project is a Reddit-style social media web application built using Next.js, React 18, Chakra UI, and Firebase. Users can create posts, join communities, and interact with content in a modern UI.
 
+[A Complete Guide to Build Reddit Clone in ReactJs.](https://www.sevensquaretech.com/build-reddit-clone-reactjs-with-code/)
+
 Tech Stack:
 
 - Next.js 12.2.5
